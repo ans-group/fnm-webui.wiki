@@ -11,4 +11,4 @@
 ![](https://i.imgur.com/dodcxp7.png)
 
 # Action Details
-![](https://i.imgur.com/PT4XUW8.png)
+![](https://i.imgur.com/EUk0TcG.png)
